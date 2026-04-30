@@ -1,0 +1,12 @@
+{
+"name": "n8n-on-render",
+
+ "private": true,
+
+ "version": "1.0.0", 5
+
+"engines": { "node": ">=18"),
+
+ "scripts": { "start": "nän start"),
+
+ "dependencies": { "nan": "^1.0.0")
